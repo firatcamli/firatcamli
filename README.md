@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Firat 👋
 
-<!--
-**firatcamli/firatcamli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in building practical technology projects that connect software, hardware, and everyday applications.
 
-Here are some ideas to get you started:
+My focus is on exploring ideas, developing prototypes, and turning concepts into functional solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+- **Artificial Intelligence & Automation** – Practical AI applications and workflow automation.
+- **IoT & Embedded Systems** – ESP32, connected devices, and smart systems.
+- **Electronics & Hardware** – Electronic circuits, prototyping, and system integration.
+- **3D Design & Manufacturing** – 3D modeling, printing, and physical product development.
+- **Software Development** – Learning, building, and experimenting with software solutions.
+
+## Current Focus
+
+- Exploring practical AI and automation solutions.
+- Developing ESP32-based electronics and IoT projects.
+- Building hardware prototypes and 3D-printed components.
+- Learning through hands-on projects and experimentation.
+
+## My Approach
+
+I believe in learning by building, testing ideas, solving practical problems, and continuously improving.
+
+---
+
+*Always curious. Always building.*
