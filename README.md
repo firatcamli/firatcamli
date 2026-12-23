@@ -1,4 +1,4 @@
-# Hi, I'm Firat 👋
+# Hi, I'm Firat
 
 I'm a technology enthusiast focused on building practical solutions by combining software, hardware, and artificial intelligence.
 
