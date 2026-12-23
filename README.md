@@ -34,5 +34,3 @@ I believe in learning by building, experimenting with new technologies, and tran
 ---
 
 *Always curious. Always building.*
-
-**Website:** [aactech.com.tr](https://www.aactech.com.tr)
